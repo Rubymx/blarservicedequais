@@ -6,7 +6,9 @@
 <title>Quai Blar</title>
 <link rel="canonical" href="https://quaiblar.com/">
 <meta http-equiv="refresh" content="0; url=https://quaiblar.com/">
-<script>location.replace("https://quaiblar.com"+location.pathname.replace(/^\/+/,"/")+location.search+location.hash);</script>
+<script>(function(){var p=location.pathname.toLowerCase().replace(/\/+$/,""),h="";
+if(/produit|quai|elevat|accessoir/.test(p))h="produits.html";else if(/photo|galer|realis/.test(p))h="#realisations";else if(/contact|soumis/.test(p))h="#contact";else if(/service|install|repar|restaur/.test(p))h="#services";
+location.replace("https://quaiblar.com/"+h);})();</script>
 <style>body{margin:0;font:17px/1.5 system-ui,sans-serif;background:#fff;color:#141c35;display:grid;place-items:center;min-height:100vh;padding:16px;text-align:center}a{color:#2b62aa}</style>
 </head>
 <body>
